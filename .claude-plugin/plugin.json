@@ -1,0 +1,19 @@
+{
+  "name": "z-accelerator",
+  "version": "0.1.0",
+  "description": "Idea-to-market pipeline. Give it a raw idea, get back a complete market-ready package — refined through rigorous checkpoints that optimize the idea at every stage. Produces market research, lean canvas, MVP spec, design system, tech stack, business model, financial projections, launch plan, pitch materials, and launch content.",
+  "author": {
+    "name": "Zach @ Computer Connection"
+  },
+  "keywords": [
+    "startup",
+    "idea",
+    "accelerator",
+    "market-ready",
+    "launch",
+    "mvp",
+    "business-model",
+    "pitch",
+    "validation"
+  ]
+}
