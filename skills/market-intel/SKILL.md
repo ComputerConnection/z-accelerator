@@ -1,6 +1,9 @@
 ---
+name: market-intel
 title: Market Intelligence
-description: Deep, adversarial competitive research. Maps the real competitive landscape, finds opportunity gaps, and builds honest market sizing.
+description: >
+  Deep, adversarial competitive research. Maps the real competitive landscape,
+  finds opportunity gaps, and builds honest market sizing.
 trigger_phrases:
   - "market intelligence"
   - "competitive research"

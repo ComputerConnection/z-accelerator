@@ -1,6 +1,9 @@
 ---
-name: Market Ready Verdict
-description: Final comprehensive evaluation of complete startup package across 8 dimensions. Determine if ready to ship or needs more work. Triggers - final verdict, market ready, is this ready, final evaluation
+name: market-ready-verdict
+description: >
+  Final comprehensive evaluation of complete startup package across 8 dimensions.
+  Determine if ready to ship or needs more work. Triggers - final verdict,
+  market ready, is this ready, final evaluation
 ---
 
 # FINAL VERDICT: MARKET READINESS

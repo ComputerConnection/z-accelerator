@@ -1,6 +1,9 @@
 ---
+name: idea-refinery
 title: The Idea Refinery
-description: Pressure-test and actively refine a raw startup idea through 6 critical lenses into something sharper and more defensible.
+description: >
+  Pressure-test and actively refine a raw startup idea through 6 critical lenses
+  into something sharper and more defensible.
 trigger_phrases:
   - "refine my idea"
   - "idea refinery"

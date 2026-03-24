@@ -1,6 +1,8 @@
 ---
-name: Product Blueprint
-description: Designs the complete MVP and product architecture—what to build, how to build it, what it looks like
+name: product-blueprint
+description: >
+  Designs the complete MVP and product architecture—what to build, how to build
+  it, what it looks like
 triggers:
   - product blueprint
   - MVP spec

@@ -1,6 +1,8 @@
 ---
-name: Business Architect
-description: Builds a complete, challenged business model from validated ideas and market intelligence
+name: business-architect
+description: >
+  Builds a complete, challenged business model from validated ideas and market
+  intelligence
 triggers:
   - business model
   - business architecture

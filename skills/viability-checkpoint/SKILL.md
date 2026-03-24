@@ -1,6 +1,9 @@
 ---
-name: Viability Checkpoint
-description: Score the idea on 6 dimensions, optimize weak areas, and route to next phase or back to refinement. Triggers - viability check, checkpoint 1, is this idea viable
+name: viability-checkpoint
+description: >
+  Score the idea on 6 dimensions, optimize weak areas, and route to next phase
+  or back to refinement. Triggers - viability check, checkpoint 1, is this idea
+  viable
 ---
 
 # CHECKPOINT 1: VIABILITY GATE

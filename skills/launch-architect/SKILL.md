@@ -1,6 +1,9 @@
 ---
-name: Launch Architect
-description: Build the complete launch package - timeline, checklists, content, pitch deck, and investor summary. Everything needed to go to market. Triggers - launch plan, launch architecture, get ready to launch, prepare for launch
+name: launch-architect
+description: >
+  Build the complete launch package - timeline, checklists, content, pitch deck,
+  and investor summary. Everything needed to go to market. Triggers - launch plan,
+  launch architecture, get ready to launch, prepare for launch
 ---
 
 # PHASE 5: LAUNCH ARCHITECTURE

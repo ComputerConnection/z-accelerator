@@ -1,6 +1,9 @@
 ---
-name: Blueprint Checkpoint
-description: Evaluate business model and product blueprint together for coherence. Verify every feature serves the business and unit economics work. Triggers - blueprint check, checkpoint 2, does this all fit together
+name: blueprint-checkpoint
+description: >
+  Evaluate business model and product blueprint together for coherence.
+  Verify every feature serves the business and unit economics work.
+  Triggers - blueprint check, checkpoint 2, does this all fit together
 ---
 
 # CHECKPOINT 2: BLUEPRINT GATE
